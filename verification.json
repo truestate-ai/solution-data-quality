@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-04T10:58:11.541784+00:00",
+  "commands": [
+    "python3 -m unittest -v test_run.py",
+    "python3 run.py --input sample.csv --output-dir output"
+  ],
+  "python": "3.15.0",
+  "sample_metrics": {
+    "columns": 5,
+    "duplicate_id_rows": 3,
+    "invalid_numeric_cells": 0,
+    "missing_cells": 5,
+    "negative_values": 3,
+    "rows": 103
+  },
+  "sample_sha256": "1f070a2fcc15843eba6fe069f6d1d54ca0e3d60468326bad9ff8a8486be92bcd",
+  "scope": "Bundled synthetic sample and known-answer tests only; no production or cloud qualification.",
+  "tests": {
+    "failed": 0,
+    "passed": 6,
+    "result": "test_docker_build_context_excludes_private_outputs (test_run.SolutionTests.test_docker_build_context_excludes_private_outputs) ... ok\ntest_input_is_not_overwritten (test_run.SolutionTests.test_input_is_not_overwritten) ... ok\ntest_known_quality_findings (test_run.SolutionTests.test_known_quality_findings) ... ok\ntest_nonfinite_numbers_are_findings (test_run.SolutionTests.test_nonfinite_numbers_are_findings) ... ok\ntest_sample_and_hash_receipts (test_run.SolutionTests.test_sample_and_hash_receipts) ... ok\ntest_user_input_origin_and_hash (test_run.SolutionTests.test_user_input_origin_and_hash) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.034s\n\nOK\n"
+  }
+}
